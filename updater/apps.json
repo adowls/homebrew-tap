@@ -44,8 +44,8 @@
     "appBundle": "WPS 灵犀.app",
     "versionApi": {
       "url": "https://www.lingxi.cn/kdg/api/v1/params/MusaConfig",
-      "versionPointer": "data.download-url-latest.platforms.mac-arm.version",
-      "downloadUrlPointer": "data.download-url-latest.platforms.mac-arm.url",
+      "versionPointer": "data.download-url.platforms.mac-arm.version",
+      "downloadUrlPointer": "data.download-url.platforms.mac-arm.url",
       "required": true
     },
     "directFilePattern": "lingxi-desktop-[0-9.]+-arm64\\.dmg(?:[?#]|$)"
