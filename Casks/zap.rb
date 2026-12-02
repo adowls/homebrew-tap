@@ -1,5 +1,5 @@
 cask "zap" do
-  version "2.17.0"
+  version "2.17.1"
   sha256 "3b3c6c8b105a33cb2a7d718e7f9aa41418a6d8aae3887d94a42523b5eeac723b"
 
   url "https://github.com/zaproxy/zaproxy/releases/download/v#{version}/ZAP_#{version}_aarch64.dmg"
