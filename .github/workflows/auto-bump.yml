@@ -17,6 +17,9 @@ jobs:
         uses: actions/checkout@v5
 
       - name: Check and bump outdated casks
+        env:
+          # 供 livecheck 的 GitHub API 策略（如 github_latest）认证使用，避免限流
+          HOMEBREW_GITHUB_API_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           export HOMEBREW_NO_COLOR=1
           export NO_COLOR=1
