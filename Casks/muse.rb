@@ -1,6 +1,6 @@
 cask "muse" do
-  version "15.1"
-  sha256 "2fb1e512bbdf8577054fcd18da33a3a1d9af676606e5658b0833fa84d61c30f8"
+  version "16.0"
+  sha256 "45e0ec64bf48703a226fd69bebc76f221e19004248effb2959a4d0a2d4bac230"
   url "https://github.com/adowls/homebrew-tap/releases/download/muse-v#{version}/Muse-#{version}.dmg"
   name "Muse"
   desc "Muse — Your Personal AI Agent"
