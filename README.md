@@ -34,7 +34,6 @@ brew "<cask>"
 | `lingxi` | WPS 灵犀专业版（Apple 芯片） | 专用同步器镜像到 GitHub Releases |
 | `mediainfoex` | MediaInfo Finder 扩展 | 上游 livecheck + 自动 bump |
 | `muse` | Muse AI 客户端 | 专用同步器镜像到 GitHub Releases |
-| `zap` | Zed Attack Proxy | 上游 livecheck + 自动 bump |
 
 ## 自动化
 
