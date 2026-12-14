@@ -71,11 +71,25 @@ jobs:
             # 替换版本号
             sed -i '' -E "s/version \"$old_ver\"/version \"$latest_ver\"/" "$rb_file"
 
+            # brew tap 会对工作区做 git clone 生成副本，之后对工作区的修改 brew 看不到。
+            # 必须把改动同步进 tap 副本，否则 brew ruby 会按旧版本拼 URL，算出旧安装包的 sha256。
+            tapped_rb="$(brew --repository adowls/tap)/${rb_file}"
+            if [ -f "$tapped_rb" ]; then
+              cp "$rb_file" "$tapped_rb"
+            fi
+
             # 动态计算下载 URL
             download_url=$(brew ruby -e 'puts Cask::CaskLoader.load("adowls/tap/'"$cask_name"'").url.to_s' 2>/dev/null || true)
             if [ -z "$download_url" ] || [[ "$download_url" == *"null"* ]]; then
               raw_url=$(grep -E '^\s*url\s+"' "$rb_file" | head -n1 | sed -E 's/.*url "([^"]+)".*/\1/')
               download_url=$(echo "$raw_url" | sed "s/#{version}/$latest_ver/g" | sed "s/#{arch}/aarch64/g")
+            fi
+
+            # 保险检查：URL 必须包含目标版本号，防止读到旧副本算出旧安装包的哈希
+            if [[ "$download_url" != *"$latest_ver"* ]]; then
+              echo "错误: 下载 URL 未包含目标版本 $latest_ver ($download_url)，正在回滚 $cask_name..."
+              git checkout -- "$rb_file"
+              continue
             fi
 
             echo "正在下载安装包并计算哈希: $download_url"
