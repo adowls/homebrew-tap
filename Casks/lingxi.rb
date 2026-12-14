@@ -1,6 +1,6 @@
 cask "lingxi" do
-  version "1.3.62"
-  sha256 "d941ec748a911d267b251ed0cae42299a5b2370b2a991c174b0b437f2e9165a2"
+  version "1.3.65"
+  sha256 "5354bf3c4e8ce05f8bfdc241bdb1d76c7514dcce595748a825670979857e57a2"
   url "https://github.com/adowls/homebrew-tap/releases/download/lingxi-v#{version}/lingxi-desktop-#{version}-arm64.dmg"
   name "WPS 灵犀专业版"
   desc "AI office assistant"
