@@ -2,7 +2,7 @@ cask "double-commander" do
   arch arm: "aarch64"
 
   version "1.2.12"
-  sha256 arm:   "5fd85c49a968c2fa23bf77561035aaed87924a569cad290dbb278fe483392c3f"
+  sha256 arm:   "f53bbe00ddb877458751f73d178aaef4be31050378bbe435205ffdd3ccf11496"
 
   url "https://github.com/doublecmd/doublecmd/releases/download/v#{version}/doublecmd-#{version}.cocoa.#{arch}.dmg"
   name "Double Commander"
