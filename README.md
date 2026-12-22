@@ -34,6 +34,7 @@ brew "<cask>"
 | `lingxi` | WPS 灵犀专业版（Apple 芯片） | 专用同步器镜像到 GitHub Releases |
 | `mediainfoex` | MediaInfo Finder 扩展 | 上游 livecheck + 自动 bump |
 | `muse` | Muse AI 客户端 | 专用同步器镜像到 GitHub Releases |
+| `omlx` | oMLX：Apple Silicon 本地大模型推理服务（macOS 26/27 构建） | 上游 livecheck + 自动 bump |
 
 ## 自动化
 
