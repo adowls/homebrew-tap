@@ -1,6 +1,6 @@
 cask "ipa-decrypt" do
-  version "1.2.6"
-  sha256 arm:   "a280b008968a524aee5ffd6d9fd4cd137976b6d72cbd4e07535c463a8a32374b"
+  version "1.2.7"
+  sha256 arm:   "1224fd32dc5a457b7aa0cdbb323fba2c3b0fcc5ef0acb78c97f989d4c96ad618"
 
   # 上游 Release tag（含 iOS 版本号）与 macOS 应用版本不一致，
   # 因此使用 GitHub latest 直链，版本号由 dmg 文件名承载
