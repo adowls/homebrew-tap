@@ -1,6 +1,6 @@
 cask "comate" do
-  version "1.8.39"
-  sha256 "32f0944a3cd187634323fb21402448c2f6a26649fe1df5954a1f0844e3487353"
+  version "1.8.41"
+  sha256 "88c406ccdff4adc8f3724d68c6121c406f60bb6d77b6906c59b26b98ffe4f2e0"
   url "https://github.com/adowls/homebrew-tap/releases/download/comate-v#{version}/WPS.Comate_#{version}_aarch64.dmg"
   name "WPS Comate"
   desc "AI office assistant"
