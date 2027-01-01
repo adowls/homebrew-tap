@@ -31,23 +31,5 @@
     "clickSelector": "a:has-text('下载 Apple 芯片版')",
     "directFilePattern": "WPS(?:%20|\\s|\\.)Comate[_-][0-9.]+_aarch64\\.dmg(?:[?#]|$)",
     "appBundle": "WPS Comate.app"
-  },
-  {
-    "id": "lingxi",
-    "name": "WPS 灵犀专业版",
-    "desc": "AI office assistant",
-    "homepage": "https://www.lingxi.cn/",
-    "pageUrl": "https://www.lingxi.cn/download",
-    "versionRegex": "(?:软件版本[^0-9]{0,20}v?|lingxi-desktop-)([0-9.]+)",
-    "clickSelector": "button:has-text('下载 macOS 版')",
-    "downloadOptionSelector": "button[data-quick-download-platform='mac-arm']",
-    "appBundle": "WPS 灵犀.app",
-    "versionApi": {
-      "url": "https://www.lingxi.cn/kdg/api/v1/params/MusaConfig",
-      "versionPointer": "data.download-url.platforms.mac-arm.version",
-      "downloadUrlPointer": "data.download-url.platforms.mac-arm.url",
-      "required": true
-    },
-    "directFilePattern": "lingxi-desktop-[0-9.]+-arm64\\.dmg(?:[?#]|$)"
   }
 ]
